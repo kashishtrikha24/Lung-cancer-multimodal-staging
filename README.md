@@ -98,7 +98,7 @@ Full tables: [`results_tcga/RESULTS.md`](results_tcga/RESULTS.md).
 Python 3.10 or newer. CPU only; a GPU is used automatically for slide feature extraction if one is present.
 
 ```bash
-git clone https://github.com/kashishtrikha24/Lung-cancer-multimodal-staging
+git clone https://github.com/kashishtrikha24/Lung-cancer-multimodal-staging.git
 cd MATR
 python3 -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
