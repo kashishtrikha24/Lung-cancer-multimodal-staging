@@ -1,0 +1,44 @@
+{
+ "dataset": "real: TCGA",
+ "SYNTHETIC_DATA": false,
+ "n_test": 103,
+ "test_accuracy_all_inputs": 0.3786407766990291,
+ "ablation": {
+  "without_CT": {
+   "accuracy": 0.4368932038834951,
+   "drop": -0.058252427184465994
+  },
+  "without_PET": {
+   "accuracy": 0.3786407766990291,
+   "drop": 0.0
+  },
+  "without_WSI": {
+   "accuracy": 0.3300970873786408,
+   "drop": 0.04854368932038833
+  },
+  "without_GEN": {
+   "accuracy": 0.33980582524271846,
+   "drop": 0.03883495145631066
+  },
+  "without_CL": {
+   "accuracy": 0.34951456310679613,
+   "drop": 0.029126213592232997
+  }
+ },
+ "mean_gate": {
+  "CT": 0.5437355041503906,
+  "PET": 0.5158028602600098,
+  "WSI": 0.5011816620826721,
+  "GEN": 0.5411815643310547,
+  "CL": 0.5277463793754578
+ },
+ "attention_by_visit": {},
+ "clinical_permutation_importance": {
+  "age": -0.009708737864077666,
+  "sex_male": 0.009708737864077666,
+  "pack_years": 0.0,
+  "ever_smoker": -0.009708737864077666,
+  "ecog": 0.0,
+  "histology_squamous": 0.0
+ }
+}

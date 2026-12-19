@@ -1,0 +1,278 @@
+{
+ "name": "single_CT",
+ "dataset": "synthetic",
+ "SYNTHETIC_DATA": true,
+ "modalities": "CT",
+ "fusion": "gated",
+ "classes": 3,
+ "n_dev": 2400,
+ "n_test": 600,
+ "train_frac": 1.0,
+ "cv": {
+  "train": {
+   "accuracy": {
+    "mean": 0.34375,
+    "sd": 0.0045643546458763685
+   },
+   "macro_f1": {
+    "mean": 0.28792065045286136,
+    "sd": 0.0469637700497397
+   },
+   "balanced_accuracy": {
+    "mean": 0.3436697047498488,
+    "sd": 0.004519835517794141
+   },
+   "progression_auc": {
+    "mean": 0.5177101724766866,
+    "sd": 0.007838005770323007
+   },
+   "progression_accuracy": {
+    "mean": 0.5100277897403354,
+    "sd": 0.003080432977340613
+   }
+  },
+  "val": {
+   "accuracy": {
+    "mean": 0.32875,
+    "sd": 0.015500896031448566
+   },
+   "macro_f1": {
+    "mean": 0.27097082943110223,
+    "sd": 0.037995714382699594
+   },
+   "balanced_accuracy": {
+    "mean": 0.32906926702865996,
+    "sd": 0.015453753224854795
+   },
+   "progression_auc": {
+    "mean": 0.5103115521025033,
+    "sd": 0.0270559504306159
+   },
+   "progression_accuracy": {
+    "mean": 0.506059765652422,
+    "sd": 0.011338501171036243
+   }
+  },
+  "test": {
+   "accuracy": {
+    "mean": 0.34,
+    "sd": 0.011498792207106895
+   },
+   "macro_f1": {
+    "mean": 0.2823073460142406,
+    "sd": 0.04860761379655545
+   },
+   "balanced_accuracy": {
+    "mean": 0.34,
+    "sd": 0.011498792207106884
+   },
+   "progression_auc": {
+    "mean": 0.48808882644499085,
+    "sd": 0.0046385770399469005
+   },
+   "progression_accuracy": {
+    "mean": 0.4847682119205299,
+    "sd": 0.005148743395006893
+   }
+  }
+ },
+ "test_ensemble": {
+  "n": 600.0,
+  "accuracy": 0.3283333333333333,
+  "macro_f1": 0.3266693250687314,
+  "balanced_accuracy": 0.32833333333333337,
+  "progression_auc": 0.4836377473363775,
+  "progression_accuracy": 0.48344370860927155
+ },
+ "test_ensemble_patients_with_input": {
+  "n_patients": 497,
+  "n": 497.0,
+  "accuracy": 0.32595573440643866,
+  "macro_f1": 0.3170488773685663,
+  "balanced_accuracy": 0.3246803547457143
+ },
+ "test_confusion_matrix": [
+  [
+   53,
+   71,
+   76
+  ],
+  [
+   46,
+   77,
+   77
+  ],
+  [
+   57,
+   76,
+   67
+  ]
+ ],
+ "test_ensemble_by_cohort": {
+  "cohort_0": {
+   "n": 361.0,
+   "accuracy": 0.31301939058171746,
+   "macro_f1": 0.31135127234148,
+   "balanced_accuracy": 0.31320018365472907,
+   "class_counts": [
+    121,
+    120,
+    120
+   ]
+  },
+  "cohort_1": {
+   "n": 239.0,
+   "accuracy": 0.3514644351464435,
+   "macro_f1": 0.3496865203761756,
+   "balanced_accuracy": 0.35121308016877634,
+   "class_counts": [
+    79,
+    80,
+    80
+   ]
+  }
+ },
+ "folds": [
+  {
+   "fold": 0,
+   "epochs_run": 13,
+   "train": {
+    "n": 1920.0,
+    "accuracy": 0.3385416666666667,
+    "macro_f1": 0.21142583470169676,
+    "balanced_accuracy": 0.3385416666666667,
+    "progression_auc": 0.5068499209515922,
+    "progression_accuracy": 0.5082304526748971
+   },
+   "val": {
+    "n": 480.0,
+    "accuracy": 0.33958333333333335,
+    "macro_f1": 0.20432344642750258,
+    "balanced_accuracy": 0.33958333333333335,
+    "progression_auc": 0.545508762271768,
+    "progression_accuracy": 0.5082872928176796
+   },
+   "test": {
+    "n": 600.0,
+    "accuracy": 0.3333333333333333,
+    "macro_f1": 0.2007836158636055,
+    "balanced_accuracy": 0.3333333333333333,
+    "progression_auc": 0.4919993755610194,
+    "progression_accuracy": 0.49448123620309054
+   }
+  },
+  {
+   "fold": 1,
+   "epochs_run": 13,
+   "train": {
+    "n": 1920.0,
+    "accuracy": 0.340625,
+    "macro_f1": 0.2718562982296556,
+    "balanced_accuracy": 0.340625,
+    "progression_auc": 0.5103515919722348,
+    "progression_accuracy": 0.5161290322580645
+   },
+   "val": {
+    "n": 480.0,
+    "accuracy": 0.325,
+    "macro_f1": 0.25974893162393164,
+    "balanced_accuracy": 0.325,
+    "progression_auc": 0.5399277079156795,
+    "progression_accuracy": 0.48760330578512395
+   },
+   "test": {
+    "n": 600.0,
+    "accuracy": 0.35333333333333333,
+    "macro_f1": 0.2825956309386615,
+    "balanced_accuracy": 0.35333333333333333,
+    "progression_auc": 0.4840572922764703,
+    "progression_accuracy": 0.48344370860927155
+   }
+  },
+  {
+   "fold": 2,
+   "epochs_run": 13,
+   "train": {
+    "n": 1920.0,
+    "accuracy": 0.35104166666666664,
+    "macro_f1": 0.3307802999579257,
+    "balanced_accuracy": 0.3508420252694302,
+    "progression_auc": 0.526864716112141,
+    "progression_accuracy": 0.5093296475466482
+   },
+   "val": {
+    "n": 480.0,
+    "accuracy": 0.30416666666666664,
+    "macro_f1": 0.28037020450813555,
+    "balanced_accuracy": 0.3049947426331758,
+    "progression_auc": 0.48230317679558005,
+    "progression_accuracy": 0.514745308310992
+   },
+   "test": {
+    "n": 600.0,
+    "accuracy": 0.3416666666666667,
+    "macro_f1": 0.3236851943436818,
+    "balanced_accuracy": 0.3416666666666666,
+    "progression_auc": 0.4846231901026421,
+    "progression_accuracy": 0.48344370860927155
+   }
+  },
+  {
+   "fold": 3,
+   "epochs_run": 13,
+   "train": {
+    "n": 1920.0,
+    "accuracy": 0.346875,
+    "macro_f1": 0.34315533698322215,
+    "balanced_accuracy": 0.34687500000000004,
+    "progression_auc": 0.5244997013142175,
+    "progression_accuracy": 0.5081967213114754
+   },
+   "val": {
+    "n": 480.0,
+    "accuracy": 0.325,
+    "macro_f1": 0.3156497915425849,
+    "balanced_accuracy": 0.325,
+    "progression_auc": 0.48549075391180657,
+    "progression_accuracy": 0.5196629213483146
+   },
+   "test": {
+    "n": 600.0,
+    "accuracy": 0.35,
+    "macro_f1": 0.3387111945759385,
+    "balanced_accuracy": 0.35000000000000003,
+    "progression_auc": 0.49524840963197125,
+    "progression_accuracy": 0.48344370860927155
+   }
+  },
+  {
+   "fold": 4,
+   "epochs_run": 20,
+   "train": {
+    "n": 1920.0,
+    "accuracy": 0.3416666666666667,
+    "macro_f1": 0.2823854823918066,
+    "balanced_accuracy": 0.3414648318131473,
+    "progression_auc": 0.5199849320332479,
+    "progression_accuracy": 0.5082530949105915
+   },
+   "val": {
+    "n": 480.0,
+    "accuracy": 0.35,
+    "macro_f1": 0.29476177305335655,
+    "balanced_accuracy": 0.3507682591767907,
+    "progression_auc": 0.49832735961768226,
+    "progression_accuracy": 0.5
+   },
+   "test": {
+    "n": 600.0,
+    "accuracy": 0.32166666666666666,
+    "macro_f1": 0.26576109434931583,
+    "balanced_accuracy": 0.3216666666666667,
+    "progression_auc": 0.48451586465285096,
+    "progression_accuracy": 0.47902869757174393
+   }
+  }
+ ],
+ "seconds": 206.8
+}

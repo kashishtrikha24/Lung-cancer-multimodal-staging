@@ -1,0 +1,258 @@
+{
+ "name": "matr_all5_gated_4class",
+ "dataset": "real: TCGA",
+ "SYNTHETIC_DATA": false,
+ "modalities": "CT,PET,WSI,GEN,CL",
+ "fusion": "gated",
+ "classes": 4,
+ "n_dev": 409,
+ "n_test": 103,
+ "train_frac": 1.0,
+ "cv": {
+  "train": {
+   "accuracy": {
+    "mean": 0.5237431938539568,
+    "sd": 0.1351073407830102
+   },
+   "macro_f1": {
+    "mean": 0.3542320585190563,
+    "sd": 0.1703022393055256
+   },
+   "balanced_accuracy": {
+    "mean": 0.3979008340505835,
+    "sd": 0.14032360589268503
+   },
+   "progression_auc": {
+    "mean": 0.6280339641690706,
+    "sd": 0.06054419814337894
+   },
+   "progression_accuracy": {
+    "mean": 0.5310315965056912,
+    "sd": 0.02119558777165218
+   }
+  },
+  "val": {
+   "accuracy": {
+    "mean": 0.45986148750376393,
+    "sd": 0.1107528114620569
+   },
+   "macro_f1": {
+    "mean": 0.25371030590330446,
+    "sd": 0.08229717474253798
+   },
+   "balanced_accuracy": {
+    "mean": 0.3086698973541079,
+    "sd": 0.05622422437959584
+   },
+   "progression_auc": {
+    "mean": 0.5357103911414256,
+    "sd": 0.10337538849799263
+   },
+   "progression_accuracy": {
+    "mean": 0.5193164532588813,
+    "sd": 0.07075092194008419
+   }
+  },
+  "test": {
+   "accuracy": {
+    "mean": 0.42135922330097086,
+    "sd": 0.0932443277945085
+   },
+   "macro_f1": {
+    "mean": 0.21149991455893966,
+    "sd": 0.04460588061731035
+   },
+   "balanced_accuracy": {
+    "mean": 0.266186974789916,
+    "sd": 0.020268972452061086
+   },
+   "progression_auc": {
+    "mean": 0.5963793103448276,
+    "sd": 0.05668560686946318
+   },
+   "progression_accuracy": {
+    "mean": 0.44927536231884063,
+    "sd": 0.05869117893135241
+   }
+  }
+ },
+ "test_ensemble": {
+  "n": 103.0,
+  "accuracy": 0.44660194174757284,
+  "macro_f1": 0.22799210593328242,
+  "balanced_accuracy": 0.24244747899159663,
+  "progression_auc": 0.6172413793103448,
+  "progression_accuracy": 0.391304347826087
+ },
+ "test_ensemble_patients_with_input": null,
+ "test_confusion_matrix": [
+  [
+   41,
+   3,
+   12,
+   0
+  ],
+  [
+   18,
+   3,
+   4,
+   0
+  ],
+  [
+   13,
+   2,
+   2,
+   0
+  ],
+  [
+   4,
+   1,
+   0,
+   0
+  ]
+ ],
+ "test_ensemble_by_cohort": {},
+ "folds": [
+  {
+   "fold": 0,
+   "epochs_run": 14,
+   "train": {
+    "n": 327.0,
+    "accuracy": 0.5749235474006116,
+    "macro_f1": 0.3196198830409357,
+    "balanced_accuracy": 0.32470884584302945,
+    "progression_auc": 0.6419957206769111,
+    "progression_accuracy": 0.5172413793103449
+   },
+   "val": {
+    "n": 82.0,
+    "accuracy": 0.5,
+    "macro_f1": 0.21839080459770113,
+    "balanced_accuracy": 0.2534090909090909,
+    "progression_auc": 0.5978260869565217,
+    "progression_accuracy": 0.44680851063829785
+   },
+   "test": {
+    "n": 103.0,
+    "accuracy": 0.47572815533980584,
+    "macro_f1": 0.20482625482625483,
+    "balanced_accuracy": 0.23535714285714285,
+    "progression_auc": 0.5948275862068966,
+    "progression_accuracy": 0.43478260869565216
+   }
+  },
+  {
+   "fold": 1,
+   "epochs_run": 13,
+   "train": {
+    "n": 327.0,
+    "accuracy": 0.5474006116207951,
+    "macro_f1": 0.17687747035573123,
+    "balanced_accuracy": 0.25,
+    "progression_auc": 0.6896969696969697,
+    "progression_accuracy": 0.5025125628140703
+   },
+   "val": {
+    "n": 82.0,
+    "accuracy": 0.5365853658536586,
+    "macro_f1": 0.1746031746031746,
+    "balanced_accuracy": 0.25,
+    "progression_auc": 0.44126984126984126,
+    "progression_accuracy": 0.5882352941176471
+   },
+   "test": {
+    "n": 103.0,
+    "accuracy": 0.5436893203883495,
+    "macro_f1": 0.1761006289308176,
+    "balanced_accuracy": 0.25,
+    "progression_auc": 0.7008620689655172,
+    "progression_accuracy": 0.42028985507246375
+   }
+  },
+  {
+   "fold": 2,
+   "epochs_run": 16,
+   "train": {
+    "n": 327.0,
+    "accuracy": 0.5443425076452599,
+    "macro_f1": 0.481402988697039,
+    "balanced_accuracy": 0.4762031529215931,
+    "progression_auc": 0.609060906090609,
+    "progression_accuracy": 0.565
+   },
+   "val": {
+    "n": 82.0,
+    "accuracy": 0.47560975609756095,
+    "macro_f1": 0.3176470588235294,
+    "balanced_accuracy": 0.35384615384615387,
+    "progression_auc": 0.6387520525451561,
+    "progression_accuracy": 0.62
+   },
+   "test": {
+    "n": 103.0,
+    "accuracy": 0.4077669902912621,
+    "macro_f1": 0.27630471380471383,
+    "balanced_accuracy": 0.2876995798319328,
+    "progression_auc": 0.5474137931034483,
+    "progression_accuracy": 0.5652173913043478
+   }
+  },
+  {
+   "fold": 3,
+   "epochs_run": 12,
+   "train": {
+    "n": 327.0,
+    "accuracy": 0.27217125382262997,
+    "macro_f1": 0.18146259998242067,
+    "balanced_accuracy": 0.30362165963431786,
+    "progression_auc": 0.5210758731433159,
+    "progression_accuracy": 0.53
+   },
+   "val": {
+    "n": 82.0,
+    "accuracy": 0.24390243902439024,
+    "macro_f1": 0.17649501661129569,
+    "balanced_accuracy": 0.2935222672064777,
+    "progression_auc": 0.3830128205128205,
+    "progression_accuracy": 0.48
+   },
+   "test": {
+    "n": 103.0,
+    "accuracy": 0.2621359223300971,
+    "macro_f1": 0.15434782608695652,
+    "balanced_accuracy": 0.28411764705882353,
+    "progression_auc": 0.5439655172413793,
+    "progression_accuracy": 0.42028985507246375
+   }
+  },
+  {
+   "fold": 4,
+   "epochs_run": 19,
+   "train": {
+    "n": 328.0,
+    "accuracy": 0.6798780487804879,
+    "macro_f1": 0.611797350519155,
+    "balanced_accuracy": 0.6349705118539776,
+    "progression_auc": 0.6783403512375474,
+    "progression_accuracy": 0.5404040404040404
+   },
+   "val": {
+    "n": 81.0,
+    "accuracy": 0.5432098765432098,
+    "macro_f1": 0.3814154748808214,
+    "balanced_accuracy": 0.3925719748088169,
+    "progression_auc": 0.6176911544227887,
+    "progression_accuracy": 0.46153846153846156
+   },
+   "test": {
+    "n": 103.0,
+    "accuracy": 0.4174757281553398,
+    "macro_f1": 0.24592014914595559,
+    "balanced_accuracy": 0.2737605042016807,
+    "progression_auc": 0.5948275862068965,
+    "progression_accuracy": 0.4057971014492754
+   }
+  }
+ ],
+ "seconds": 83.3
+}

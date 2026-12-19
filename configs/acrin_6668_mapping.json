@@ -1,0 +1,33 @@
+{
+  "_how_to_fill": [
+    "1) Download both ACRIN 6668 clinical file sets from the TCIA collection page (both are needed).",
+    "2) Run:  python3 prepare_real_data.py --inspect <set1 file> <set2 file>   and look up the column names.",
+    "3) Replace every REPLACE_... below with the real column name (or set the field to null if it does not exist).",
+    "4) id_format turns a numeric case number into the DICOM PatientID; check it against your DICOM folder names",
+    "   (e.g. ACRIN-NSCLC-FDG-PET-001). Remove id_format if the sheet already holds the full ID.",
+    "Field spec: a column name, or {column, map} for coded values, or {column, contains} for text matching,",
+    "or {column, type: stage} for AJCC stage text, or {date_column, baseline_date_column} for a day count."
+  ],
+  "cohort_name": "ACRIN6668",
+  "id_column": "REPLACE_case_id_column",
+  "id_format": "ACRIN-NSCLC-FDG-PET-{:03d}",
+  "files": [
+    {"path": "../raw/ACRIN6668_clinical/REPLACE_file_set_1.xls", "sheet": null},
+    {"path": "../raw/ACRIN6668_clinical/REPLACE_file_set_2.xls", "sheet": null}
+  ],
+  "fields": {
+    "stage": {"column": "REPLACE_ajcc_stage_column", "type": "stage"},
+    "age": "REPLACE_age_column",
+    "sex_male": {"column": "REPLACE_sex_column", "map": {"M": 1, "MALE": 1, "1": 1, "F": 0, "FEMALE": 0, "2": 0}},
+    "pack_years": null,
+    "ever_smoker": null,
+    "ecog": {"column": "REPLACE_performance_status_column", "map": {"0": 0, "1": 1, "2": 2, "3": 3, "4": 4}},
+    "bmi": null,
+    "histology_squamous": {"column": "REPLACE_histology_column", "contains": {"squam": 1}, "default": 0},
+    "progression_event": {"column": "REPLACE_progression_flag_column", "map": {"1": 1, "YES": 1, "Y": 1, "0": 0, "NO": 0, "N": 0}},
+    "progression_days": "REPLACE_days_to_progression_column",
+    "death_event": {"column": "REPLACE_vital_status_column", "map": {"DEAD": 1, "1": 1, "ALIVE": 0, "0": 0}},
+    "death_days": "REPLACE_days_to_death_column",
+    "followup_days": "REPLACE_days_to_last_contact_column"
+  }
+}

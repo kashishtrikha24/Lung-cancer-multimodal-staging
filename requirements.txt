@@ -1,0 +1,16 @@
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+scipy>=1.11
+torch>=2.2
+matplotlib>=3.8
+pydicom>=2.4          # CT/PET DICOM
+openpyxl>=3.1         # .xlsx clinical sheets
+xlrd>=2.0             # old .xls clinical sheets (ACRIN file sets)
+h5py>=3.9             # .h5 slide-feature files (CLAM format)
+# only for extract_wsi_features.py:
+openslide-python>=1.3
+openslide-bin>=4.0
+torchvision>=0.17
+scikit-image>=0.22
+# timm               # optional, for --encoder timm:... (e.g. UNI)

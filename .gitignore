@@ -1,0 +1,10 @@
+# environments and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# real data and caches (TCIA / GDC terms do not allow redistribution)
+data/
+raw/
