@@ -2,12 +2,9 @@
 
 MATR combines five kinds of data for the same patient (CT, PET, pathology slides, gene expression and clinical records) to predict the **stage group** of a lung cancer (I / II / III–IV) and the **risk of progression within two years**. It works with whatever tests a patient has, follows patients across repeated visits, and reports which inputs its predictions relied on.
 
-Course project for Carleton University (COMP 5116 Machine Learning, and ITEC 5205 Design and Development of Data-intensive Applications, Fall 2026).
-Team: Kashish Trikha, Aayeshasiddiqua Shaikh, Nazish Karim.
+Course project for Carleton University ITEC 5205 Design and Development of Data-intensive Applications, Fall 2026).
 
 📄 Final report: [`paper/final_report/MATR_Final_Report.pdf`](paper/final_report/MATR_Final_Report.pdf)
-
-> **Please read:** the synthetic results show that each mechanism works as designed. They are not clinical accuracy. On real data (TCGA-LUAD) the signal is weak and MATR does not clearly beat simpler models. See [Results](#results) and [Limitations](#limitations).
 
 ## Contents
 
